@@ -49,6 +49,15 @@
       ],
       "versions": [
         {
+          "version": "1.37.8",
+          "buildVersion": "105",
+          "date": "2026-12-05",
+          "localizedDescription": "**KOVE ThinkerRide dashboards:** when a video channel stops working, the app asks the dash to start the picture again instead of leaving the TFT black.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.37.8/MOTO-HUB-iOS.ipa",
+          "size": 8677567,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.37.7",
           "buildVersion": "104",
           "date": "2026-11-23",
