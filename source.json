@@ -49,6 +49,15 @@
       ],
       "versions": [
         {
+          "version": "1.37.9",
+          "buildVersion": "106",
+          "date": "2026-12-07",
+          "localizedDescription": "**Thai and Simplified Chinese:** about 130 more texts are now translated, and every language now uses the same words as MOTO-HUB for Android.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.37.9/MOTO-HUB-iOS.ipa",
+          "size": 8665169,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.37.8",
           "buildVersion": "105",
           "date": "2026-12-05",
