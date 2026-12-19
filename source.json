@@ -49,6 +49,15 @@
       ],
       "versions": [
         {
+          "version": "1.37.11",
+          "buildVersion": "108",
+          "date": "2026-12-19",
+          "localizedDescription": "**Search finds every street:** streets with the same name are now all listed.\n\n**Avoid toll roads:** it works also when you do not avoid motorways.\n\n**Voice guidance:** it continues with the phone locked, and after a call or Siri.\n\n**Dashboard clock:** now beside the logo.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.37.11/MOTO-HUB-iOS.ipa",
+          "size": 8708962,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.37.10",
           "buildVersion": "107",
           "date": "2026-12-13",
