@@ -59,6 +59,15 @@
       ],
       "versions": [
         {
+          "version": "1.38.1",
+          "buildVersion": "119",
+          "date": "2026-12-23",
+          "localizedDescription": "**Connection:** more dashboard QR codes, hidden Wi-Fi networks, more reliable Bluetooth setup and video, better support for the dashboard clock.\n\n**Map fixes:** one turn banner on your own dashboards, position and zoom kept when you change map, Apple and satellite maps centred correctly.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.38.1/MOTO-HUB-iOS.ipa",
+          "size": 26401128,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.38.0",
           "buildVersion": "116",
           "date": "2026-12-23",
