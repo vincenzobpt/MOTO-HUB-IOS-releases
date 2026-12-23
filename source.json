@@ -1,0 +1,476 @@
+{
+  "name": "MOTO-HUB",
+  "subtitle": "A ride dashboard for motorcycles with an EasyConn screen",
+  "description": "MOTO-HUB turns an iPhone into the navigation and ride display for motorcycles whose dashboard speaks the EasyConn/Carbit protocol — CFMOTO, Voge, Zontes, Moto Morini, Benelli, KOVE, QJ Motor and others. The phone draws a map, speed, navigation and trip data and projects it onto the motorcycle's own screen.\n\nQuestions, problems or feedback: https://discord.gg/FzhXZtPhC8",
+  "iconURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/motohub-icon.png",
+  "website": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases",
+  "tintColor": "#C8F240",
+  "apps": [
+    {
+      "name": "MOTO-HUB",
+      "bundleIdentifier": "io.motohub.ios",
+      "developerName": "Vincenzo Buonomano",
+      "subtitle": "Map, speed and navigation on your motorcycle's screen",
+      "localizedDescription": "MOTO-HUB projects a ride dashboard onto the screen built into your motorcycle.\n\nIt speaks the EasyConn protocol used by CFMOTO, Voge, Zontes, Moto Morini, Benelli, KOVE, QJ Motor, Morbidelli and Rieju dashboards. Pair by scanning the QR code the dashboard shows, and the phone takes over the display: a vector map, turn-by-turn navigation with spoken directions, speed, altitude, compass, weather, trip metrics and route elevation.\n\nWHAT ELSE IT DOES\n\n• Design your own dashboards on the phone, or install one from the community\n• Engine data from a Bluetooth LE OBD adapter or an OBDLink MX+\n• The song playing in Apple Music, on dashboards with a music player\n• Fuel, food, hotels and more on the map, with names, and stops you can add while you ride\n• Every ride recorded, with lean, braking and corners\n• Fourteen languages\n\nWHAT YOU NEED\n\n• A motorcycle whose dashboard supports phone projection over Wi-Fi\n• iOS 17 or later\n\nWHAT SIDELOADING COSTS YOU\n\nThese limits are Apple's, not this app's, and all three bite at the worst moment:\n\n• You sign in with your own Apple ID. AltStore uses it to sign the app on your device. Your credentials go to Apple, never to MOTO-HUB.\n• The app stops working after 7 days unless AltStore refreshes it. Refreshing takes seconds over Wi-Fi, but it has to happen. Refresh before a long trip.\n• A free Apple ID allows 3 sideloaded apps at a time, across everything you have installed this way.\n\nA paid Apple Developer account raises the 7 days to a year and the limit to 100.\n\nONE THING THAT WILL NOT WORK\n\nJoining the motorcycle's Wi-Fi automatically needs an entitlement a free Apple ID cannot carry. The app detects this, says so once, and everything else works — join the motorcycle's network by hand in Settings, then press Connect.\n\nMaps, routing, places and weather come from Apple, Google and free public services (OpenFreeMap, Valhalla, Photon, Open-Meteo, OpenStreetMap) and need no account. If you route often you can add your own Stadia Maps key in Settings; leaving it empty keeps the public server.\n\nThe motorcycle's Wi-Fi has no internet of its own, so map tiles travel over mobile data.\n\nMOTO-HUB is a personal, non-commercial project. Not affiliated with CFMOTO or any motorcycle manufacturer.\n\nYou can lock the phone while you ride and the dashboard keeps running. The Dim button is still there if you would rather keep the app in front with the screen dark.",
+      "iconURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/motohub-icon.png",
+      "tintColor": "#C8F240",
+      "category": "utilities",
+      "screenshots": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/screenshots/tft-dashboard.png",
+          "width": 800,
+          "height": 384
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/screenshots/routes.png",
+          "width": 1206,
+          "height": 2622
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/screenshots/guidance.png",
+          "width": 1206,
+          "height": 2622
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/screenshots/tft-dash.png",
+          "width": 800,
+          "height": 384
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/screenshots/dashboards.png",
+          "width": 1206,
+          "height": 2622
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/screenshots/places.png",
+          "width": 1206,
+          "height": 2622
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/screenshots/garage.png",
+          "width": 1206,
+          "height": 2622
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/screenshots/settings.png",
+          "width": 1206,
+          "height": 2622
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.38.1",
+          "buildVersion": "119",
+          "date": "2026-12-23",
+          "localizedDescription": "**Connection:** more dashboard QR codes, hidden Wi-Fi networks, more reliable Bluetooth setup and video, better support for the dashboard clock.\n\n**Map fixes:** one turn banner on your own dashboards, position and zoom kept when you change map, Apple and satellite maps centred correctly.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.38.1/MOTO-HUB-iOS.ipa",
+          "size": 26401128,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.38.0",
+          "buildVersion": "116",
+          "date": "2026-12-23",
+          "localizedDescription": "**Make your own dashboards:** the Dash editor is now on iPhone, with community dashboards.\n\n**Engine data:** from a Bluetooth LE OBD adapter or an OBDLink MX+.\n\n**Music player on dashboards:** it shows the song playing in Apple Music.\n\n**Navigation:** full-screen map, places with icons and names, a new guidance screen, stops added while you ride, fuel prices around you.\n\n**New Garage and Settings,** with the lean calibration in Settings.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.38.0/MOTO-HUB-iOS.ipa",
+          "size": 26395314,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.37.11",
+          "buildVersion": "108",
+          "date": "2026-12-19",
+          "localizedDescription": "**Search finds every street:** streets with the same name are now all listed.\n\n**Avoid toll roads:** it works also when you do not avoid motorways.\n\n**Voice guidance:** it continues with the phone locked, and after a call or Siri.\n\n**Dashboard clock:** now beside the logo.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.37.11/MOTO-HUB-iOS.ipa",
+          "size": 8708962,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.37.10",
+          "buildVersion": "107",
+          "date": "2026-12-13",
+          "localizedDescription": "**Mirroring fills the dash screen:** the picture now stretches to the whole dashboard by default; Fit, Fill and the edge margins are in Garage › your motorcycle › Mirroring picture.\n\n**Dashboard clock:** fixed on VOGE, Benelli TRK 902 and Cyclone RX2 dashboards whose clock hours went back to 00.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.37.10/MOTO-HUB-iOS.ipa",
+          "size": 8691030,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.37.9",
+          "buildVersion": "106",
+          "date": "2026-12-07",
+          "localizedDescription": "**Thai and Simplified Chinese:** about 130 more texts are now translated, and every language now uses the same words as MOTO-HUB for Android.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.37.9/MOTO-HUB-iOS.ipa",
+          "size": 8665169,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.37.8",
+          "buildVersion": "105",
+          "date": "2026-12-05",
+          "localizedDescription": "**KOVE ThinkerRide dashboards:** when a video channel stops working, the app asks the dash to start the picture again instead of leaving the TFT black.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.37.8/MOTO-HUB-iOS.ipa",
+          "size": 8677567,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.37.7",
+          "buildVersion": "104",
+          "date": "2026-11-23",
+          "localizedDescription": "**Six more languages:** Czech, Turkish, Russian, Polish, Thai and Simplified Chinese, the same 14 as Android.\n\n**KOVE 625X and other Yunmo dashboards:** no more black TFT after the link drops.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.37.7/MOTO-HUB-iOS.ipa",
+          "size": 8674581,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.37.6",
+          "buildVersion": "103",
+          "date": "2026-11-18",
+          "localizedDescription": "**EyLink dashboards (KTEY).** The QR code of dashboards such as the Aveta Vanguard 250 V2 is no longer rejected. If yours was, scan it again.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.37.6/MOTO-HUB-1.37.6.ipa",
+          "size": 8791302,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.37.5",
+          "buildVersion": "102",
+          "date": "2026-11-16",
+          "localizedDescription": "**KOVE 625X.** The app now reaches the dashboard after you join its Wi-Fi. In 1.37.4 it recognised the bike but never got an answer from it.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.37.5/MOTO-HUB-1.37.5.ipa",
+          "size": 8790477,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.37.4",
+          "buildVersion": "101",
+          "date": "2026-11-16",
+          "localizedDescription": "**KOVE 625X support.** MOTO-HUB now recognises the 625X dashboard by its Wi-Fi name and connects with the right settings, also for bikes already in your Garage.\n\n**Benelli and QJ dashboards.** The connection no longer drops after about 16 minutes of riding.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.37.4/MOTO-HUB-1.37.4.ipa",
+          "size": 8791028,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.37.3",
+          "buildVersion": "100",
+          "date": "2026-11-13",
+          "localizedDescription": "**Fewer automatic reports.** Each kind of error report now goes out at most once a day, and a dashboard that is switched off no longer counts as an error.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.37.3/MOTO-HUB-1.37.3.ipa",
+          "size": 8784353,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.37.2",
+          "buildVersion": "99",
+          "date": "2026-11-11",
+          "localizedDescription": "**Simpler first screen.** One button to scan your dashboard's QR code.\n\n**Kove with EyLink over Bluetooth.** MOTO-HUB now asks for your iPhone's Personal Hotspot after the scan. Garage changes apply right away.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.37.2/MOTO-HUB-1.37.2.ipa",
+          "size": 8785107,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.37.1",
+          "buildVersion": "98",
+          "date": "2026-11-11",
+          "localizedDescription": "**Kove with EyLink.** Dashboards that create their own Wi-Fi network now connect. Connection problems now show up in the diagnostics report.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.37.1/MOTO-HUB-1.37.1.ipa",
+          "size": 8750233,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.37.0",
+          "buildVersion": "97",
+          "date": "2026-11-06",
+          "localizedDescription": "**Kove with EyLink.** MOTO-HUB now connects to Kove dashboards that use EyLink. Scan the code on the dashboard's connection screen. Some dashboards join your Personal Hotspot: enter its name and password for the bike in the Garage.\n\n**Navigation.** Speed limits now work on your route and off it. Speed cameras, mountain passes and places on the map load more reliably, and places come from Apple first.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.37.0/MOTO-HUB-1.37.0.ipa",
+          "size": 8749225,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.36.5",
+          "buildVersion": "96",
+          "date": "2026-10-28",
+          "localizedDescription": "**BMW.** MOTO-HUB now works with the BMW Motorrad 10.25\" TFT in Map mode. Pair the bike in the iPhone's Bluetooth settings, then tap \"Suzuki, Ducati or BMW with mySPIN?\" on the pairing screen.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.36.5/MOTO-HUB-1.36.5.ipa",
+          "size": 8659265,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.36.4",
+          "buildVersion": "95",
+          "date": "2026-10-25",
+          "localizedDescription": "**Suzuki and Ducati.** If the picture source sends nothing for three seconds, MOTO-HUB switches to its own map instead of leaving the dashboard blank. This happened with CarPlay on the dashboard switched on and no CarPlay receiver app running.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.36.4/MOTO-HUB-1.36.4.ipa",
+          "size": 8636244,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.36.3",
+          "buildVersion": "94",
+          "date": "2026-10-25",
+          "localizedDescription": "**Suzuki and Ducati.** The motorcycle no longer loses the picture when you lock your iPhone or switch to another app. The map keeps going on the dashboard with the phone in your pocket.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.36.3/MOTO-HUB-1.36.3.ipa",
+          "size": 8636029,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.36.2",
+          "buildVersion": "93",
+          "date": "2026-10-25",
+          "localizedDescription": "**Suzuki and Ducati.** If your iPhone will not join the motorcycle's Wi-Fi by itself, MOTO-HUB now shows the network name and password so you can join it by hand. The password can be copied, and the connection carries on as soon as your phone is on that network.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.36.2/MOTO-HUB-1.36.2.ipa",
+          "size": 8635464,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.36.1",
+          "buildVersion": "92",
+          "date": "2026-10-24",
+          "localizedDescription": "**Suzuki and Ducati fix.** MOTO-HUB now finds a SUZUKI mySPIN or Ducati Connect motorcycle that is paired with your iPhone; in 1.36.0 it could not see the bike at all. The connection also no longer goes wrong if Transport in the Garage was changed for these bikes.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.36.1/MOTO-HUB-1.36.1.ipa",
+          "size": 8630254,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.36.0",
+          "buildVersion": "91",
+          "date": "2026-10-24",
+          "localizedDescription": "**Suzuki and Ducati.** MOTO-HUB now works with SUZUKI mySPIN (GSX-S1000GT, GSX-S1000GX) and Ducati Connect (Multistrada V4): pair the bike in the iPhone's Bluetooth settings, then tap \"Suzuki or Ducati with mySPIN?\" on the pairing screen. On these bikes OK switches the side panels and up and down change the widgets. Also new: CarPlay on the dashboard (experimental, in Settings) and a Trash row on the Trips page. Fixed a short glitch in the dashboard picture.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.36.0/MOTO-HUB-1.36.0.ipa",
+          "size": 8626153,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.35.1",
+          "buildVersion": "90",
+          "date": "2026-10-19",
+          "localizedDescription": "**Navigation fixes.** Place search uses Apple Maps first and finds more places. Navigation ends when you really reach your destination, round trips no longer end right after you leave, and if you leave an imported GPX track MOTO-HUB leads you back to it. The map keeps your direction when you stop.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.35.1/MOTO-HUB-1.35.1.ipa",
+          "size": 8545130,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.35.0",
+          "buildVersion": "89",
+          "date": "2026-10-18",
+          "localizedDescription": "**Phone as a dashboard, offline rerouting and new widgets.** Use your iPhone itself as a dashboard with up to three widgets, find the way back with no signal, and add Roadbook, Curve radar and a north-up Mini-map. Importing a GPX route no longer freezes the app, and Connect joins the saved dashboard Wi-Fi after a bike restart.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.35.0/MOTO-HUB-1.35.0.ipa",
+          "size": 8536564,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.34.8",
+          "buildVersion": "88",
+          "date": "2026-10-10",
+          "localizedDescription": "**Dashboards that pair over Bluetooth now connect.** Some dashboards, like the one on the Keeway XDV 125, are set up over Bluetooth and keep their Wi-Fi password to themselves: MOTO-HUB now finds them, picks up the Wi-Fi details by itself and connects.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.34.8/MOTO-HUB-1.34.8.ipa",
+          "size": 8386702,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.34.7",
+          "buildVersion": "87",
+          "date": "2026-10-07",
+          "localizedDescription": "**Your dashboard stays right, and your ride stats stay real.** The dashboard map now points the right way with Apple Maps and the screen off, the video recovers by itself if it breaks after unlocking your phone, and top speed, lean angle and g-forces are no longer thrown off by lost GPS signals (rides you already recorded are corrected too). The connection to your dashboard is also steadier from one ride to the next.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.34.7/MOTO-HUB-1.34.7.ipa",
+          "size": 8385126,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.34.5",
+          "buildVersion": "85",
+          "date": "2026-09-25",
+          "localizedDescription": "**The Discord link works again.** The Discord button in About led nowhere because the old invite had expired. It now opens the MOTO-HUB server.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.34.5/MOTO-HUB-1.34.5.ipa",
+          "size": 8373240,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.34.4",
+          "buildVersion": "84",
+          "date": "2026-09-23",
+          "localizedDescription": "**Your dashboard keeps the right time.** On some dashboards, like the Benelli TRK 902's, the clock showed a wrong time as soon as the iPhone connected, and the wrong time stayed after you disconnected. The app now sends your iPhone's time, so the dashboard's clock is right.\n\nNew website: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.34.4/MOTO-HUB-1.34.4.ipa",
+          "size": 8373243,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.34.3",
+          "buildVersion": "83",
+          "date": "2026-09-23",
+          "localizedDescription": "For KOVE riders, from the first rider to bring an iPhone to a KOVE and send us the logs.\n\n**The app finds your dashboard.** It no longer says \"No dashboard answered over Bluetooth\" with the bike switched on next to you: it reconnects to the dashboard it met before, and to one already connected to your phone.\n\n**Your motorcycle, not the one next to it.** The app picks the dashboard that belongs to your bike instead of the first one in range.\n\n**The dashboard and the app understand each other.** The dashboard's pairing confirmation is recognised, its messages are answered, and the connection no longer drops after a few minutes.\n\n**Start from the dashboard.** Hold UP on the dashboard and the app sends the picture straight away.\n\nNew website: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.34.3/MOTO-HUB-1.34.3.ipa",
+          "size": 8370810,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.34.2",
+          "buildVersion": "82",
+          "date": "2026-09-20",
+          "localizedDescription": "A follow-up to 1.34.1, an hour later, and everything in 1.34.1 comes with it.\n\n**Mount calibration works on phones where it never could.** On some iPhones iOS refuses to give the app orientation measured against true north — and when it refuses, it sends nothing at all, so the calibration screen kept showing MOVING even with the phone flat on a table. The app now asks for magnetic north instead, and for a plain orientation mode after that. Calibration works in all three cases.\n\n**Lean angle survives the fallback.** On magnetic north it picks up a couple of degrees of local declination, far too small to see. If even that is unavailable, lean is left blank rather than filled in with a number that would look right and be wrong. And once the app finds an orientation mode that works it remembers it, instead of spending a second failing every time the sensors start.\n\n**From 1.34.1:** the dashboard stays live with your phone locked in a pocket, Apple Maps is a choice for both your phone and the motorcycle's screen, routes can be told to avoid motorways, tolls and ferries, and average speed no longer counts time spent standing at lights as time spent riding — rides you have already recorded repair themselves on first launch.\n\n## Ride with us and tell us what breaks\n\nThis release exists because one rider sent a screenshot, then a log, then another log, and each one moved it forward.\n\n**https://discord.gg/FzhXZtPhC8**",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.34.2/MOTO-HUB-1.34.2.ipa",
+          "size": 8356059,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.34.1",
+          "buildVersion": "81",
+          "date": "2026-09-20",
+          "localizedDescription": "The dashboard now keeps going with your phone locked in a pocket, you can pick Apple Maps if you prefer it, and routes take your preferences into account.\n\n**Lock the phone and the dashboard stays live.** Locking it used to end the session and leave the motorcycle's screen black until you took the phone out again. The picture now carries on with the phone dark in your pocket, and the map keeps moving under you rather than freezing. Projecting without recording no longer drops out either.\n\n**Choose Apple Maps.** If you prefer Apple's cartography it is now a setting, and one setting covers both your phone and the motorcycle's screen so the two always agree. MapLibre stays the default, and offline areas remain MapLibre's. The first map of a session also arrives about six seconds sooner: it was being thrown away a moment before it appeared and started over.\n\n**Tell the route what to avoid.** Motorways, tolls, ferries, and a single surface dial running from tarmac only, through balanced, to adventure. Change your mind at a petrol stop and it applies to your next route and every reroute after it.\n\n**Fixed.** Mount calibration refused to work at all, insisting the motorcycle was moving while it stood on its centre stand with the engine off — it was not being fussy, it was receiving nothing from the motion sensors and had no way to say so. Average speed read far too low, because time spent standing at lights and stopped for coffee was counted as time spent riding; rides you have already recorded repair themselves the first time you open this version. And speed limits and speed cameras answer more often, with a second data server behind the one that started turning us away.\n\n## Ride with us and tell us what breaks\n\nMOTO-HUB for iOS is built in the open, with riders: someone rides, something is wrong, they say so, it gets fixed. Both fixes in this release came straight from a rider's message.\n\n**https://discord.gg/FzhXZtPhC8**",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.34.1/MOTO-HUB-1.34.1.ipa",
+          "size": 8354873,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.33.0",
+          "buildVersion": "79",
+          "date": "2026-09-05",
+          "localizedDescription": "Everything that has landed since 1.17.0, in one update. Rides now know how they were ridden, the map knows what is coming up, and asking for help takes one tap instead of a conversation.\n\n**Your rides, in full.** Every ride now measures how far the bike leaned, how hard you braked and how many corners you took — not just where you went. Ten seconds of mount calibration teaches the app how your phone is held, so the lean it reports is the bike's. Rides are named after the places they ran between, can be turned straight back into a route, replayed on the map from above or from the saddle, joined together across a fuel stop, and sent to Google Earth to fly in 3D. Say something about a road and the voice note stays pinned where you said it.\n\n**On the road.** Fuel prices along your route, from the national open-data services in Italy, Spain, Portugal and France and from OpenStreetMap everywhere else. Speed camera alerts where showing them is allowed — Germany, Switzerland, Austria and France. Speed limits asked every 500 metres and remembered, so the limit shown is the one for the road you are on. Night maps that turn dark when the sun goes down. And you can mirror your phone to the dashboard while recording the ride.\n\n**Your dashboard.** If yours is not recognised you can now say which one it is and the app works out the rest — and MOTO-HUB introduces itself as MOTO-HUB, rather than pretending to be anyone else's software.\n\n**Getting help, in one tap.** Settings › Diagnostic reports now shows a Support ID that identifies your phone and your motorcycle: quote it on Discord and your case is found instantly. From the same place you can send a report — everything needed to understand a fault, packaged and sent, with \"What gets sent\" listing exactly what is in it first. It is off until you turn it on, and after a crash the app asks once whether to send that one.\n\n**Language and privacy.** German and Dutch added: MOTO-HUB now speaks English, German, Dutch, French, Italian, Spanish, Portuguese and Korean. The privacy policy is one tap from the settings that govern it, and turning diagnostics off stops the sending there and then, not at the next launch.\n\n**Fixed.** Recorded tracks no longer draw a straight line across the miles your phone spent in a pocket — the app was letting iOS suspend the GPS. Mount calibration now actually takes effect. Permissions are asked for at the moment they are needed, and the app no longer asks for anything it does not use.\n\n## Ride with us and tell us what breaks\n\nMOTO-HUB for iOS is built in the open, with riders: someone rides, something is wrong, they say so, it gets fixed. Most of what is in this release started as somebody's message.\n\n**https://discord.gg/FzhXZtPhC8**",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.33.0/MOTO-HUB-1.33.0.ipa",
+          "size": 8222393,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.17.0",
+          "buildVersion": "56",
+          "date": "2026-08-20",
+          "localizedDescription": "MOTO-HUB now speaks your language.\n\n**Six languages: English, Italiano, Español, Français, Português, 한국어.** The app follows your phone, or you can pick one yourself in Settings › Language. It changes everything at once — the screens, the turn-by-turn instructions, and the voice that reads them.\n\n**The voice stopped mixing languages.** It used to say \"in duecento **meters**\" — an Italian sentence with an English word in the middle of it. Distances are now spoken in the same language as everything else.\n\n**Your music comes back when the instruction ends.** It was dipping for a turn and then staying quiet until the *end of the next one*, half a minute later. That is fixed.\n\n**Pick the colour of your route.** Seven of them, in Settings › Route colour, and the one you choose shows on the phone map and on the motorcycle's screen. The new default is electric blue, because the old lime disappeared into the daytime map — the route is now readable on a light map for the first time.\n\n**The map stops spinning.** Zooming with gloves on could twist it by accident. Rotation is off; pinch still zooms.\n\n**Also:** clearer wording throughout, and the messages you see when a connection goes wrong now say what happened in your own language.\n\n## Thank you, SimoneSwitch\n\nEvery fix in this release — the stuck music, the half-English voice, the route lost in the daytime map, the map that spun on its own — came from one rider going out, paying attention, and writing it all down. **SimoneSwitch** on our Discord found all four in a single ride and described them precisely enough to fix. Thank you.\n\n## Ride with us and tell us what breaks\n\nThat is how this app gets better: someone rides, something is wrong, they say so. One message on Discord is all it takes.\n\nYou are especially welcome if you ride a **KOVE** — support for those dashboards shipped last week and we are still waiting for the first road report — or a Voge, Zontes, Benelli, QJ Motor, Moto Morini or Morbidelli.\n\n**https://discord.gg/FzhXZtPhC8**",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.17.0/MOTO-HUB-1.17.0.ipa",
+          "size": 7511376,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.13.0",
+          "buildVersion": "52",
+          "date": "2026-08-20",
+          "localizedDescription": "KOVE motorcycles, and a real archive for your rides.\n\n**KOVE dashboards are now supported.** A KOVE doesn't connect like the others — it pairs over Bluetooth and then calls your phone, rather than waiting to be called. Until now MOTO-HUB searched the network for it and found nothing, forever. Scan the QR code on the dashboard as usual and the app recognises it and takes care of the rest. Say yes to the Bluetooth and Local Network prompts when they appear — without them the dashboard has no way to reach your phone.\n\n**Trips is an archive now, not a list.** Open Trips and you get your riding year at a glance, then your months, then the rides inside them. Search by name, sort by distance or date, and hold a ride to pick out several at once.\n\n**Tap a ride and it opens.** Before, nothing happened. Now you get the route drawn on a map you can open full screen, how far you went and how long it took, your average and top speed, how much you climbed, and the shape of the climb.\n\n**Deleting is no longer final.** Rides go to a trash and wait there 30 days. Clear out a whole month by mistake and there is an Undo right where you did it — and the trash is the only place anything is really gone for good.\n\n## Ride with us and tell us what breaks\n\nMOTO-HUB for iOS is young and it is tested by the people who use it. Every fix in the last month came from someone sending a log after a ride that went wrong.\n\nYou are especially welcome if you have a **KOVE** — or a Voge, Zontes, Benelli, QJ Motor, Moto Morini or Morbidelli, which are all supported and all thin on riders.\n\nIt costs you one message. Come and say which motorcycle you ride:\n**https://discord.gg/FzhXZtPhC8**",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.13.0/MOTO-HUB-1.13.0.ipa",
+          "size": 7118640,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.12.0",
+          "buildVersion": "51",
+          "date": "2026-08-16",
+          "localizedDescription": "Navigation, properly.\n\n**A NAV section instead of a search box.** Tap NAV and you get a live map that grows when you start typing, your recent places, your favourites, and Home and Work. The app now has a proper bar at the bottom — Ride, NAV, Trips, Garage, Settings — instead of four unlabelled icons in a corner.\n\n**See the route before you commit to it.** Distance, time and arrival; the climb ahead as a profile you can drag and pinch; where the bends are and which stretch is the best one; every turn in a list. Tap anything and the map dives to it.\n\n**What's on the way.** Mountain passes with their height, fuel stops with how far off the road they are, speed cameras, and the weather **at the hour you'll actually get there** — \"rain from 42 km, in about 35 minutes\" — not the weather outside your window now.\n\n**Plan a ride with stops.** Search or tap the map to add them, drag to reorder. Or tap any road on the route map and it redraws to pass through there.\n\n**Places worth stopping at.** Fuel, food, coffee, viewpoints, motorcycle workshops and twenty more — on the map, tap one to ride there or keep it.\n\n**Follow a GPX.** Import one and ride it. Saved routes now show their actual shape, so you can tell last Sunday from last month at a glance.\n\n**When you arrive**, the app says so and offers to keep the place.\n\n**Also:** an About page with the version, the safety notice and the links — please read it — and clearer messages when something goes wrong: no signal, a busy free server, or a destination too far away now say so instead of showing the same line.\n\nStuck, or it worked? Tell us: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.12.0/MOTO-HUB-1.12.0.ipa",
+          "size": 6909709,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.10.0",
+          "buildVersion": "24",
+          "date": "2026-08-09",
+          "localizedDescription": "Your whole phone on the motorcycle's screen.\n\n**Screen mirroring** is a new mode, next to Ride Dashboard. Start it and whatever is on your phone shows up on the dashboard — Waze, Google Maps, anything you like — and it keeps going when you switch apps.\n\nThe first time, iOS shows you a list and asks what to broadcast: pick **MOTO-HUB Screen**. It only asks once.\n\n**Dim the phone.** A new button darkens the phone's screen while everything carries on. Press it before you switch to your navigation app. Locking the phone still ends the session, so use this instead.\n\n**Fixed: the route was drawn in the wrong place.** On the dashboard the line sat between the streets rather than on them — right under you, wrong everywhere else. It now follows the road, and the map scrolls more smoothly.\n\n**Can't join the motorcycle's Wi-Fi?** The app now shows you the network name and password it read from the QR code, ready to copy.\n\n**It tells you which dashboard it connected to**, so you can tell your motorcycle apart from anything else on the network.\n\nStuck, or it worked? Tell us: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.10.0/MOTO-HUB-1.10.0.ipa",
+          "size": 6455631,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.9.4",
+          "buildVersion": "23",
+          "date": "2026-08-07",
+          "localizedDescription": "Now spots the most common reason the app can't find your motorcycle: the phone quietly joined a hotspot instead.\n\niPhones remember networks and rejoin them on their own, and iOS never tells the app which one you're on — so being on a friend's hotspot, or your other phone's, looked exactly like being on the motorcycle. The app now recognises those networks and says so, instead of hunting for a dashboard that was never there.\n\nStuck, or it worked? Tell us: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.9.4/MOTO-HUB-1.9.4.ipa",
+          "size": 6390966,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.9.3",
+          "buildVersion": "22",
+          "date": "2026-08-07",
+          "localizedDescription": "When the app can't find your motorcycle, it now tells you why.\n\nInstead of just \"no dashboard found\", it checks the network you're on and says what it found: whether your motorcycle answered but isn't ready yet, or whether iOS is blocking the app from seeing it at all. Each comes with the one thing worth trying.\n\nStuck, or it worked? Tell us: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.9.3/MOTO-HUB-1.9.3.ipa",
+          "size": 6389619,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.9.2",
+          "buildVersion": "21",
+          "date": "2026-08-06",
+          "localizedDescription": "Two fixes from rider reports.\n\n• The dashboard map now moves smoothly. It was redrawing far too slowly.\n• Preview gives the map back when you close it, instead of leaving the app on your dash.\n\nTip: hold the phone in landscape while using Preview.\n\nNot tested on a motorcycle yet — tell us how it goes: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.9.2/MOTO-HUB-1.9.2.ipa",
+          "size": 6388704,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.9.1",
+          "buildVersion": "20",
+          "date": "2026-08-06",
+          "localizedDescription": "Finds motorcycles that don't announce themselves.\n\n• Some dashboards broadcast their Wi-Fi but never announce themselves on it — the app couldn't see them, and asked you to type an address you have no way of knowing. It now looks for your motorcycle on the network you're connected to.\n• If it still can't find it, the message names the two things worth checking: that Local Network is allowed in Settings › MOTO-HUB, and that your phone is joined to the motorcycle's Wi-Fi.\n\nNot tested on a motorcycle yet — let us know how it goes: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.9.1/MOTO-HUB-1.9.1.ipa",
+          "size": 6387156,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.9",
+          "buildVersion": "19",
+          "date": "2026-08-06",
+          "localizedDescription": "Fixes getting stuck on \"my phone hosts the hotspot\".\n\n• If a connection failed once, the app could end up asking for a Personal Hotspot forever — even when the motorcycle's own Wi-Fi was working fine. It now looks for your dashboard either way.\n• If your hotspot is on but the dashboard won't join it, the app now reminds you to turn on Maximise Compatibility in Settings › Personal Hotspot.\n\nNot tested on a motorcycle yet — let us know how it goes: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.9/MOTO-HUB-1.9.ipa",
+          "size": 6384805,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.8",
+          "buildVersion": "18",
+          "date": "2026-08-05",
+          "localizedDescription": "A real fix for text fields that seemed unresponsive, and a shortcut to Settings when the app can't join Wi-Fi itself.\n\n• Fixed the network name and password fields: the shared component defaulted to a numbers-and-punctuation keyboard, wrong for an ordinary Wi-Fi name. Now uses a normal keyboard everywhere except the two fields that actually need digits.\n• Those fields are now larger, clearly bordered, and easier to hit — the password field finally matches the network name field instead of looking unfinished.\n• An Open Settings button appears when this build can't join Wi-Fi on its own, instead of leaving you to find the right screen yourself.\n• A clearer message when the scanned QR is CFMOTO/Carbit's app-download code rather than a pairing one — confirmed on a real Benelli TRK 702.",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.8/MOTO-HUB-1.8.ipa",
+          "size": 6383505,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.7",
+          "buildVersion": "17",
+          "date": "2026-08-05",
+          "localizedDescription": "Controls, a smoother map, and a clearer message when the wrong QR gets scanned.\n\n• Record button on the ride dashboard page, alongside Preview, Destination and Controls.\n• Camera tilt on the dashboard's live map — leans into a 40° perspective as speed picks up.\n• Voice guidance now actually stops when a ride ends, instead of continuing to announce turns with no visible connection to why.\n• The map's position no longer jumps once a second between GPS fixes — it now moves continuously, the same technique any turn-by-turn app uses.\n• Fixed a real bug that made the live map capture fail with \"already recording\" after backgrounding the app.\n• Some dashboards show only an app-download QR with no pairing code — scanning it now says so plainly and points at manual network entry, instead of sending you to look for a screen that does not exist.\n\nThe tilt, the smoother map motion and the capture fix depend on the live map preview actually running — not yet confirmed on a motorcycle.",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.7/MOTO-HUB-1.7.ipa",
+          "size": 6380238,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.6",
+          "buildVersion": "16",
+          "date": "2026-08-04",
+          "localizedDescription": "A fix for dashboards that connect and show nothing.\n\nSome real dashboards tell the phone they cannot read the extra 4-byte frame index normally sent with every video frame. The phone agreed to drop it, then sent it anyway — the session looked connected while the dashboard's decoder choked on every frame, leaving the screen black or frozen.\n\nThe setting meant to honour that agreement was never wired up. It now follows the same rule the Android app uses: a recognised dashboard keeps the framing already proven on it, and only an unrecognised one is trusted to mean what it says about its own decoder.\n\nNot yet confirmed on a motorcycle. The in-app log now says which framing was chosen for your dashboard.",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.6/MOTO-HUB-1.6.ipa",
+          "size": 6376021,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.5",
+          "buildVersion": "15",
+          "date": "2026-08-03",
+          "localizedDescription": "Controls for the ride dashboard, and panels that can rotate through several widgets.\n\n• A Controls page with four glove-sized tiles: cycle the side panels, throw the map fullscreen, and step either panel's widget without looking at the motorcycle.\n• Tick two or more widgets for a panel and it rotates between them, from 3 seconds to a minute.\n• Fixed: the map did not grow into the space a hidden panel left, leaving black bands down the sides of the dashboard.",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.5/MOTO-HUB-1.5.ipa",
+          "size": 6370982,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.4",
+          "buildVersion": "14",
+          "date": "2026-08-03",
+          "localizedDescription": "Rewritten dashboard transport, now entirely native.\n\n• Finds the dashboard reliably: the address is read from the Bonjour record rather than a hostname that does not resolve.\n• Fixes the greeting the dashboard reads, down to the byte.\n• A dashboard that answers but never connects back is now reported instead of looking connected.\n• The log says what the dashboard asked for and what it was actually sent, so a failure can be diagnosed from one file.\n• Optional Stadia Maps routing key in Settings.",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.4/MOTO-HUB-1.4.ipa",
+          "size": 6338415,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.networking.HotspotConfiguration"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "MOTO-HUB shows the song playing in Apple Music on the dashboards that have a music player.",
+          "NSBluetoothAlwaysUsageDescription": "Some motorcycle dashboards are set up over Bluetooth before they will show your phone's screen: KOVE dashboards pair that way, and dashboards with no Wi-Fi of their own are told over Bluetooth which network to join. An OBD adapter with Bluetooth LE gives the dashboards made with Dash the engine's revs, speed, gear and temperatures.",
+          "NSCameraUsageDescription": "MOTO-HUB scans the pairing QR code shown on your motorcycle dashboard.",
+          "NSLocalNetworkUsageDescription": "MOTO-HUB connects to your motorcycle dashboard over the local network.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "MOTO-HUB keeps the ride dashboard and screen mirroring running on your motorcycle while the phone is in your pocket or you are using another app.",
+          "NSLocationWhenInUseUsageDescription": "MOTO-HUB uses your location for the ride dashboard, navigation, and to record your rides — including while the screen is off.",
+          "NSMicrophoneUsageDescription": "MOTO-HUB records the voice notes you pin to a ride, so you can say something about a road and find it again later.",
+          "NSMotionUsageDescription": "MOTO-HUB measures how far your motorcycle leaned and how hard it braked, so a ride can tell you how it was ridden."
+        }
+      }
+    }
+  ],
+  "news": []
+}
