@@ -2,7 +2,7 @@
 
 This document describes the MOTO-HUB app for iOS only. It has not been reviewed by a lawyer.
 
-Last updated: 5 September 2026
+Last updated: 23 December 2026
 
 ---
 
@@ -19,10 +19,10 @@ No other party has access to anything described here.
 
 ## The short version
 
-- **You do not have an account.** The app has no login, no registration and no user profile — there is nothing to sign in to and nothing to delete.
+- **You do not need an account.** Everything in the app works without signing in, except one thing: publishing a dashboard you made to the community, which asks you to sign in with Google. See section 4.
 - **Your rides stay on your phone.** Tracks, trips, voice notes and saved motorcycles are stored on the device and are never uploaded. They leave only if you share them yourself, with iOS's own share sheet, to somewhere you chose.
 - **There is no advertising, no tracking and no profiling.** Nothing about you is sold, shared for marketing, or used to build a profile. The app does not track you across other apps or websites and does not ask for permission to, because it has no use for it.
-- **Three kinds of data can leave the phone**, and all three are described in full below: your position, when a feature you asked for needs it; diagnostic events when something goes wrong; and — only if you ask for it or turn it on — a diagnostic report carrying the application log. The last two can be switched off in the app, and the third is off until you turn it on.
+- **Four kinds of data can leave the phone**, and all four are described in full below: your position, when a feature you asked for needs it; diagnostic events when something goes wrong, which you can switch off; a diagnostic report carrying the application log, only if you ask for it or turn it on; and a dashboard you made, only if you publish it.
 
 ## What stays on your phone
 
@@ -36,6 +36,9 @@ Held on the device, and not transmitted anywhere by the app:
 | The application log — a technical record used to diagnose faults | The app's own storage. It is uploaded only when you send a diagnostic report, or turn automatic reports on — see section 3 |
 | Wi-Fi passwords for motorcycle dashboards | The iOS Keychain |
 | A routing API key, if you choose to enter one | The iOS Keychain |
+| The sign-in for community dashboards, if you use it | The iOS Keychain |
+| Dashboards you made | The app's own storage, unless you publish them |
+| Engine values from an OBD adapter, and the song playing in Apple Music | Shown on the dashboard, not sent to anyone |
 
 You can delete any of it from within the app, and all of it by deleting the app.
 
@@ -52,6 +55,9 @@ The app has no map or routing servers of its own. It uses public services run by
 | OpenFreeMap (`tiles.openfreemap.org`) | The map area being displayed | Map tiles |
 | Valhalla, run by FOSSGIS e.V. (`valhalla1.openstreetmap.de`) | Start, destination and any waypoints | Calculating a route |
 | Photon, run by komoot (`photon.komoot.io`) | What you typed, and roughly where you are | Searching for a place |
+| Google Maps (`www.google.com`) | The kind of place you asked for, the area of the map around it, and the language and region of your phone | Places on the map: fuel, food, hotels and others |
+| Apple Maps | What you typed, the map area being displayed and places along your ride | Search, places, street names, Look Around and the Apple map |
+| GitHub (`raw.githubusercontent.com`, `github.com`) | A request for a public file; for places and cameras, the area it covers | Speed cameras, mountain passes, places and community dashboards |
 | Overpass API (`overpass-api.de`, `overpass.openstreetmap.fr`) | An area around your position | Speed limits, points of interest, mountain passes and, if enabled, speed camera locations |
 | Open-Meteo (`api.open-meteo.com`) | Points along your route | Weather and elevation |
 | Stadia Maps (`api.stadiamaps.com`) | Route requests — **only** if you enter your own key | An alternative routing service you have chosen |
@@ -73,7 +79,7 @@ When something inside the app fails, the app sends a short technical note about 
 
 **Legal basis (GDPR Art. 6(1)(f)):** our legitimate interest in keeping the app working. This is diagnostics, not analytics: nothing is used to measure you, to profile you, or to sell anything.
 
-**How to object:** open **Settings ▸ Privacy and data** in the app and turn **Send diagnostics** off. It takes effect immediately, in the session in which you turn it off, and nothing further leaves the phone.
+**How to object:** open **Settings ▸ Privacy and diagnostics** in the app and turn **Send diagnostics** off. It takes effect immediately, in the session in which you turn it off, and nothing further leaves the phone.
 
 **How long it is kept:** Sentry deletes diagnostic events automatically when its retention period expires, at most 90 days after they are received.
 
@@ -83,7 +89,7 @@ A diagnostic report is the whole application log plus a description of your setu
 collector we run ourselves, so that a fault you describe can be read rather than guessed at.
 
 **Nothing is sent unless you ask for it.** There are exactly three ways one leaves the phone:
-you tap **Send a report now** under Settings ▸ Diagnostic reports; you turn **Send reports
+you tap **Send a report now** under Settings ▸ Privacy and diagnostics; you turn **Send reports
 automatically** on, which is off by default and then sends at most one a day, one after an update,
 and one after a crash; or you answer **Send the report** to the question the app asks on the launch
 after it has crashed. Turning the switch back off stops all of it.
@@ -122,9 +128,17 @@ reports; it does not by itself delete the ones already sent — ask for that, se
 that the five most recent reports from any one installation are kept for as long as that
 installation keeps reporting.
 
-**How to have them deleted sooner:** open Settings ▸ Diagnostic reports, tap **Support ID** to copy
+**How to have them deleted sooner:** open Settings ▸ Privacy and diagnostics, tap **Support ID** to copy
 it, and send it to **vincenzo@techub.eu** asking for the reports under it to be erased. The Support
 ID is the only way we can find them, because nothing in a report says who you are.
+
+### 4. Community dashboards — only if you publish one
+
+Browsing and downloading community dashboards needs no account. To publish one, you sign in with Google on **studio.techub.eu**, which is ours. That site receives your email address, and the dashboard you send with the name you choose to show. A published dashboard is public. **Sign out** in the editor removes the sign-in from the phone.
+
+**Legal basis (GDPR Art. 6(1)(b)):** publishing what you asked us to publish.
+
+**To have your account data or a published dashboard deleted:** write to **vincenzo@techub.eu**.
 
 ## What the app asks permission for, and why
 
@@ -134,7 +148,8 @@ ID is the only way we can find them, because nothing in a report says who you ar
 | Camera | To scan the pairing QR code shown on a motorcycle dashboard |
 | Microphone | To record the voice notes you attach to a ride |
 | Motion | To measure lean and braking during a ride |
-| Bluetooth | To pair with dashboards that require it |
+| Apple Music | To show the song playing in Apple Music on a dashboard that has a music player |
+| Bluetooth | To pair with dashboards that require it, and to read an OBD adapter |
 | Local network | To reach the dashboard, which is on the motorcycle's own Wi-Fi |
 
 Refusing any of these disables the feature that needs it and nothing else. None of them are used for any purpose other than the one listed.
@@ -145,9 +160,9 @@ The app is not directed at children and collects nothing knowingly from them.
 
 ## Your rights
 
-Under the GDPR you may ask for access to your data, its correction or erasure, a restriction on its processing, and you may object to processing based on legitimate interest. Because the app holds no account, most of your data is only ever on your own device and is under your control there.
+Under the GDPR you may ask for access to your data, its correction or erasure, a restriction on its processing, and you may object to processing based on legitimate interest. Because the app needs no account, most of your data is only ever on your own device and is under your control there.
 
-For diagnostic events, write to **vincenzo@techub.eu** and say so; you may also simply switch the setting off, which stops any further collection. For diagnostic reports, quote your Support ID (Settings ▸ Diagnostic reports, tap it to copy) — without it a report cannot be traced back to you, which is the point of it and also the reason we need it to act on your request.
+For diagnostic events, write to **vincenzo@techub.eu** and say so; you may also simply switch the setting off, which stops any further collection. For diagnostic reports, quote your Support ID (Settings ▸ Privacy and diagnostics, tap it to copy) — without it a report cannot be traced back to you, which is the point of it and also the reason we need it to act on your request.
 
 You have the right to complain to a data protection authority. You may complain to the authority in the country where you live; the controller's own supervisory authority is Bulgaria's Commission for Personal Data Protection (`cpdp.bg`).
 

@@ -49,6 +49,15 @@
       ],
       "versions": [
         {
+          "version": "1.38.0",
+          "buildVersion": "116",
+          "date": "2026-12-23",
+          "localizedDescription": "**Make your own dashboards:** the Dash editor is now on iPhone, with community dashboards.\n\n**Engine data:** from a Bluetooth LE OBD adapter or an OBDLink MX+.\n\n**Music player on dashboards:** it shows the song playing in Apple Music.\n\n**Navigation:** full-screen map, places with icons and names, a new guidance screen, stops added while you ride, fuel prices around you.\n\n**New Garage and Settings,** with the lean calibration in Settings.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.38.0/MOTO-HUB-iOS.ipa",
+          "size": 26395314,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.37.11",
           "buildVersion": "108",
           "date": "2026-12-19",
@@ -435,7 +444,8 @@
           "NSBluetoothAlwaysUsageDescription": "KOVE motorcycle dashboards are paired over Bluetooth before they will show your phone's screen.",
           "NSCameraUsageDescription": "MOTO-HUB scans the pairing QR code shown on your motorcycle dashboard.",
           "NSLocalNetworkUsageDescription": "MOTO-HUB connects to your motorcycle dashboard over the local network.",
-          "NSLocationWhenInUseUsageDescription": "MOTO-HUB uses your location for the ride dashboard and navigation."
+          "NSLocationWhenInUseUsageDescription": "MOTO-HUB uses your location for the ride dashboard and navigation.",
+          "NSAppleMusicUsageDescription": "MOTO-HUB shows the song playing in Apple Music on the dashboards that have a music player."
         }
       }
     }
