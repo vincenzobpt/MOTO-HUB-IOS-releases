@@ -59,6 +59,15 @@
       ],
       "versions": [
         {
+          "version": "1.38.2",
+          "buildVersion": "120",
+          "date": "2026-12-23",
+          "localizedDescription": "**Garage:** two motorcycles that use your iPhone's hotspot now stay separate, each with its own screen size and model. If you lost one, pair it again.\n\n**Bluetooth setup:** if the dashboard does not answer over Bluetooth, the app now looks for it on your hotspot too.\n\nWebsite: https://motohub.techub.eu — join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.38.2/MOTO-HUB-iOS.ipa",
+          "size": 26401359,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.38.1",
           "buildVersion": "119",
           "date": "2026-12-23",
