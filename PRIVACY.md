@@ -8,14 +8,14 @@ Last updated: 23 December 2026
 
 ## Who is responsible
 
-The data controller for MOTO-HUB for iOS is:
+MOTO-HUB is an independent, non-commercial project made by one rider in his spare time. It is not a company product. The person responsible for the data described here (the data controller) is its author:
 
-**TECHUB EU EOOD**
-Ulitsa Rayko Daskalov 68, 2nd floor, Office 8
-4000 Plovdiv, Bulgaria
+**Vincenzo Buonomano**
 **vincenzo@techub.eu**
 
-No other party has access to anything described here.
+MOTO-HUB uses addresses under techub.eu, for email and for its servers, purely for convenience. The project has no connection with that company, which is not responsible for it.
+
+Nobody else receives anything described here, except the services named below.
 
 ## The short version
 
@@ -134,7 +134,7 @@ ID is the only way we can find them, because nothing in a report says who you ar
 
 ### 4. Community dashboards — only if you publish one
 
-Browsing and downloading community dashboards needs no account. To publish one, you sign in with Google on **studio.techub.eu**, which is ours. That site receives your email address, and the dashboard you send with the name you choose to show. A published dashboard is public. **Sign out** in the editor removes the sign-in from the phone.
+Browsing and downloading community dashboards needs no account. To publish one, you sign in with Google on **studio.techub.eu**, which is part of MOTO-HUB. That site receives your email address, and the dashboard you send with the name you choose to show. A published dashboard is public. **Sign out** in the editor removes the sign-in from the phone.
 
 **Legal basis (GDPR Art. 6(1)(b)):** publishing what you asked us to publish.
 
@@ -164,7 +164,7 @@ Under the GDPR you may ask for access to your data, its correction or erasure, a
 
 For diagnostic events, write to **vincenzo@techub.eu** and say so; you may also simply switch the setting off, which stops any further collection. For diagnostic reports, quote your Support ID (Settings ▸ Privacy and diagnostics, tap it to copy) — without it a report cannot be traced back to you, which is the point of it and also the reason we need it to act on your request.
 
-You have the right to complain to a data protection authority. You may complain to the authority in the country where you live; the controller's own supervisory authority is Bulgaria's Commission for Personal Data Protection (`cpdp.bg`).
+You have the right to complain to a data protection authority. You may complain to the authority in the country where you live.
 
 ## Changes
 

@@ -11,7 +11,7 @@
       "bundleIdentifier": "io.motohub.ios",
       "developerName": "Vincenzo Buonomano",
       "subtitle": "Map, speed and navigation on your motorcycle's screen",
-      "localizedDescription": "MOTO-HUB projects a ride dashboard onto the screen built into your motorcycle.\n\nIt speaks the EasyConn protocol used by CFMOTO, Voge, Zontes, Moto Morini, Benelli, KOVE, QJ Motor, Morbidelli and Rieju dashboards. Pair by scanning the QR code the dashboard shows, and the phone takes over the display: a vector map, turn-by-turn navigation with spoken directions, speed, altitude, compass, weather, trip metrics and route elevation.\n\nWHAT YOU NEED\n\n• A motorcycle whose dashboard supports phone projection over Wi-Fi\n• iOS 17 or later\n\nWHAT SIDELOADING COSTS YOU\n\nThese limits are Apple's, not this app's, and all three bite at the worst moment:\n\n• You sign in with your own Apple ID. AltStore uses it to sign the app on your device. Your credentials go to Apple, not to us — there is no server on our side.\n• The app stops working after 7 days unless AltStore refreshes it. Refreshing takes seconds over Wi-Fi, but it has to happen. Refresh before a long trip.\n• A free Apple ID allows 3 sideloaded apps at a time, across everything you have installed this way.\n\nA paid Apple Developer account raises the 7 days to a year and the limit to 100.\n\nONE THING THAT WILL NOT WORK\n\nJoining the motorcycle's Wi-Fi automatically needs an entitlement a free Apple ID cannot carry. The app detects this, says so once, and everything else works — join the motorcycle's network by hand in Settings, then press Connect.\n\nMaps, routing and search use free public services (OpenFreeMap, Valhalla, Photon, Open-Meteo, OpenStreetMap) and need no account. If you route often you can add your own Stadia Maps key in Settings; leaving it empty keeps the public server.\n\nThe motorcycle's Wi-Fi has no internet of its own, so map tiles travel over mobile data.\n\nNot affiliated with CFMOTO or any motorcycle manufacturer.\n\nYou can lock the phone while you ride and the dashboard keeps running. The Dim button is still there if you would rather keep the app in front with the screen dark.",
+      "localizedDescription": "MOTO-HUB projects a ride dashboard onto the screen built into your motorcycle.\n\nIt speaks the EasyConn protocol used by CFMOTO, Voge, Zontes, Moto Morini, Benelli, KOVE, QJ Motor, Morbidelli and Rieju dashboards. Pair by scanning the QR code the dashboard shows, and the phone takes over the display: a vector map, turn-by-turn navigation with spoken directions, speed, altitude, compass, weather, trip metrics and route elevation.\n\nWHAT ELSE IT DOES\n\n• Design your own dashboards on the phone, or install one from the community\n• Engine data from a Bluetooth LE OBD adapter or an OBDLink MX+\n• The song playing in Apple Music, on dashboards with a music player\n• Fuel, food, hotels and more on the map, with names, and stops you can add while you ride\n• Every ride recorded, with lean, braking and corners\n• Fourteen languages\n\nWHAT YOU NEED\n\n• A motorcycle whose dashboard supports phone projection over Wi-Fi\n• iOS 17 or later\n\nWHAT SIDELOADING COSTS YOU\n\nThese limits are Apple's, not this app's, and all three bite at the worst moment:\n\n• You sign in with your own Apple ID. AltStore uses it to sign the app on your device. Your credentials go to Apple, never to MOTO-HUB.\n• The app stops working after 7 days unless AltStore refreshes it. Refreshing takes seconds over Wi-Fi, but it has to happen. Refresh before a long trip.\n• A free Apple ID allows 3 sideloaded apps at a time, across everything you have installed this way.\n\nA paid Apple Developer account raises the 7 days to a year and the limit to 100.\n\nONE THING THAT WILL NOT WORK\n\nJoining the motorcycle's Wi-Fi automatically needs an entitlement a free Apple ID cannot carry. The app detects this, says so once, and everything else works — join the motorcycle's network by hand in Settings, then press Connect.\n\nMaps, routing, places and weather come from Apple, Google and free public services (OpenFreeMap, Valhalla, Photon, Open-Meteo, OpenStreetMap) and need no account. If you route often you can add your own Stadia Maps key in Settings; leaving it empty keeps the public server.\n\nThe motorcycle's Wi-Fi has no internet of its own, so map tiles travel over mobile data.\n\nMOTO-HUB is a personal, non-commercial project. Not affiliated with CFMOTO or any motorcycle manufacturer.\n\nYou can lock the phone while you ride and the dashboard keeps running. The Dim button is still there if you would rather keep the app in front with the screen dark.",
       "iconURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/motohub-icon.png",
       "tintColor": "#C8F240",
       "category": "utilities",
@@ -22,22 +22,32 @@
           "height": 384
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/screenshots/controls.png",
+          "imageURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/screenshots/routes.png",
           "width": 1206,
           "height": 2622
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/screenshots/tft-wide.png",
+          "imageURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/screenshots/guidance.png",
+          "width": 1206,
+          "height": 2622
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/screenshots/tft-dash.png",
           "width": 800,
           "height": 384
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/screenshots/live.png",
+          "imageURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/screenshots/dashboards.png",
           "width": 1206,
-          "height": 2520
+          "height": 2622
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/screenshots/routes.png",
+          "imageURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/screenshots/places.png",
+          "width": 1206,
+          "height": 2622
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/vincenzobpt/MOTO-HUB-IOS-releases/main/screenshots/garage.png",
           "width": 1206,
           "height": 2622
         },
@@ -441,11 +451,14 @@
           "com.apple.developer.networking.HotspotConfiguration"
         ],
         "privacy": {
-          "NSBluetoothAlwaysUsageDescription": "KOVE motorcycle dashboards are paired over Bluetooth before they will show your phone's screen.",
+          "NSAppleMusicUsageDescription": "MOTO-HUB shows the song playing in Apple Music on the dashboards that have a music player.",
+          "NSBluetoothAlwaysUsageDescription": "Some motorcycle dashboards are set up over Bluetooth before they will show your phone's screen: KOVE dashboards pair that way, and dashboards with no Wi-Fi of their own are told over Bluetooth which network to join. An OBD adapter with Bluetooth LE gives the dashboards made with Dash the engine's revs, speed, gear and temperatures.",
           "NSCameraUsageDescription": "MOTO-HUB scans the pairing QR code shown on your motorcycle dashboard.",
           "NSLocalNetworkUsageDescription": "MOTO-HUB connects to your motorcycle dashboard over the local network.",
-          "NSLocationWhenInUseUsageDescription": "MOTO-HUB uses your location for the ride dashboard and navigation.",
-          "NSAppleMusicUsageDescription": "MOTO-HUB shows the song playing in Apple Music on the dashboards that have a music player."
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "MOTO-HUB keeps the ride dashboard and screen mirroring running on your motorcycle while the phone is in your pocket or you are using another app.",
+          "NSLocationWhenInUseUsageDescription": "MOTO-HUB uses your location for the ride dashboard, navigation, and to record your rides — including while the screen is off.",
+          "NSMicrophoneUsageDescription": "MOTO-HUB records the voice notes you pin to a ride, so you can say something about a road and find it again later.",
+          "NSMotionUsageDescription": "MOTO-HUB measures how far your motorcycle leaned and how hard it braked, so a ride can tell you how it was ridden."
         }
       }
     }
