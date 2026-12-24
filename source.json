@@ -59,6 +59,15 @@
       ],
       "versions": [
         {
+          "version": "1.38.3",
+          "buildVersion": "121",
+          "date": "2026-12-24",
+          "localizedDescription": "**Start:** the app could freeze for some seconds when you pressed Start, while the video encoder started. It no longer waits.\n\nWebsite: https://motohub.techub.eu \u2014 join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.38.3/MOTO-HUB-iOS.ipa",
+          "size": 26408267,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.38.2",
           "buildVersion": "120",
           "date": "2026-12-23",
