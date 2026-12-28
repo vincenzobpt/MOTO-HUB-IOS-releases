@@ -59,6 +59,15 @@
       ],
       "versions": [
         {
+          "version": "1.38.4",
+          "buildVersion": "122",
+          "date": "2026-12-28",
+          "localizedDescription": "**Dash:** the editor on the iPhone now has dashboards that move, new widgets, copy and paste, several widgets in one card, dock styles and panels.\n\n**OBD:** a dashboard whose only engine values are in a Readings bar, an Alerts card or an automatic rule now connects to the adapter.\n\nWebsite: https://motohub.techub.eu \u2014 join the iOS test on Discord: https://discord.gg/FzhXZtPhC8",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.38.4/MOTO-HUB-iOS.ipa",
+          "size": 27294096,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.38.3",
           "buildVersion": "121",
           "date": "2026-12-24",
