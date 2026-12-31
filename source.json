@@ -59,6 +59,15 @@
       ],
       "versions": [
         {
+          "version": "1.38.5",
+          "buildVersion": "123",
+          "date": "2026-12-31",
+          "localizedDescription": "**Dash:** the editor on the iPhone now has what Dash got on Android this week. A dock can have Show when and Motion, like a card, and a button can show or hide a dock.",
+          "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.38.5/MOTO-HUB-iOS.ipa",
+          "size": 27320262,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.38.4",
           "buildVersion": "122",
           "date": "2026-12-28",
